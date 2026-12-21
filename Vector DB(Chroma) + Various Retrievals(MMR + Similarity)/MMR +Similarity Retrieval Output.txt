@@ -1,0 +1,179 @@
+Output 1 -
+
+Stored Documents length is:74
+**************************************************
+Enter the 1st question: When did India win its first Cricket World Cup?
+**************************************************
+
+ The Search Similarity score for Query 1 is below
+**************************************************
+The Result 1 is below:
+
+ The Page Contents are below
+The Page content is : Cricket became widely popular during the colonial period and developed into a major public sport after independence.
+India won the men’s Cricket World Cup in 1983 and 2011. Hockey has a distinguished history, including multiple
+
+ The Meta Data is  below
+The Page content is : {'trapped': '/False', 'creator': '(unspecified)', 'keywords': '', 'page_label': '2', 'subject': '(unspecified)', 'creationdate': '2026-11-05T13:47:10+00:00', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'author': '(anonymous)', 'total_pages': 5, 'page': 1, 'title': 'India: Intermixed History, Geography, Sports and Culture', 'moddate': '2026-11-05T13:47:10+00:00', 'producer': 'ReportLab PDF Library - (opensource)'}
+The Result 2 is below:
+
+ The Page Contents are below
+The Page content is : India’s Olympic history began in the early twentieth century. Norman Pritchard represented India at the 1900 Paris
+Olympics and won two silver medals. Indian men’s hockey teams achieved a remarkable run of Olympic success.
+
+ The Meta Data is  below
+The Page content is : {'total_pages': 5, 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'producer': 'ReportLab PDF Library - (opensource)', 'creator': '(unspecified)', 'creationdate': '2026-11-05T13:47:10+00:00', 'page': 2, 'trapped': '/False', 'moddate': '2026-11-05T13:47:10+00:00', 'subject': '(unspecified)', 'page_label': '3', 'author': '(anonymous)', 'keywords': ''}
+The Result 3 is below:
+
+ The Page Contents are below
+The Page content is : contributed in different ways. India became independent on 15 August 1947, and the Constitution came into effect on
+26 January 1950. The republic’s democratic institutions govern a country whose states and union territories contain
+
+ The Meta Data is  below
+The Page content is : {'moddate': '2026-11-05T13:47:10+00:00', 'page_label': '3', 'author': '(anonymous)', 'total_pages': 5, 'subject': '(unspecified)', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'trapped': '/False', 'creator': '(unspecified)', 'keywords': '', 'producer': 'ReportLab PDF Library - (opensource)', 'creationdate': '2026-11-05T13:47:10+00:00', 'page': 2}
+**************************************************
+
+ The MMR Search score for Query 1 is below
+**************************************************
+The Result 1 is below:
+
+ The Page Contents are below
+The Page content is : Cricket became widely popular during the colonial period and developed into a major public sport after independence.
+India won the men’s Cricket World Cup in 1983 and 2011. Hockey has a distinguished history, including multiple
+
+ The Meta Data is  below
+The Page content is : {'subject': '(unspecified)', 'moddate': '2026-11-05T13:47:10+00:00', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'creationdate': '2026-11-05T13:47:10+00:00', 'total_pages': 5, 'trapped': '/False', 'producer': 'ReportLab PDF Library - (opensource)', 'page': 1, 'creator': '(unspecified)', 'keywords': '', 'page_label': '2', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'author': '(anonymous)'}
+The Result 2 is below:
+
+ The Page Contents are below
+The Page content is : contributed in different ways. India became independent on 15 August 1947, and the Constitution came into effect on
+26 January 1950. The republic’s democratic institutions govern a country whose states and union territories contain
+
+ The Meta Data is  below
+The Page content is : {'trapped': '/False', 'subject': '(unspecified)', 'creationdate': '2026-11-05T13:47:10+00:00', 'producer': 'ReportLab PDF Library - (opensource)', 'author': '(anonymous)', 'creator': '(unspecified)', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'page_label': '3', 'total_pages': 5, 'moddate': '2026-11-05T13:47:10+00:00', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'page': 2, 'keywords': ''}
+The Result 3 is below:
+
+ The Page Contents are below
+The Page content is : India: Intermixed History, Geography, Sports & Culture
+Page 3
+The Marathas and the Sahyadris
+In the seventeenth century, Chhatrapati Shivaji Maharaj established and expanded a Maratha kingdom in the
+
+ The Meta Data is  below
+The Page content is : {'author': '(anonymous)', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'subject': '(unspecified)', 'keywords': '', 'page_label': '3', 'total_pages': 5, 'producer': 'ReportLab PDF Library - (opensource)', 'creationdate': '2026-11-05T13:47:10+00:00', 'trapped': '/False', 'creator': '(unspecified)', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'moddate': '2026-11-05T13:47:10+00:00', 'page': 2}
+Enter the 2nd question: Which festivals are celebrated across different regions of India?
+**************************************************
+
+ The MMR Search score for Query 2 is below
+**************************************************
+The Result 1 is below:
+
+ The Page Contents are below
+The Page content is : often take place during festivals connected with local seasons and sacred landscapes. Cultural traditions are living
+practices: artists, teachers, families and communities adapt them while transmitting techniques and stories to new
+generations.
+Olympics and Indian Athletes
+
+ The Meta Data is  below
+The Page content is : {'producer': 'ReportLab PDF Library - (opensource)', 'subject': '(unspecified)', 'creationdate': '2026-11-05T13:47:10+00:00', 'moddate': '2026-11-05T13:47:10+00:00', 'trapped': '/False', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'page_label': '3', 'page': 2, 'creator': '(unspecified)', 'total_pages': 5, 'title': 'India: Intermixed History, Geography, Sports and Culture', 'author': '(anonymous)', 'keywords': ''}
+The Result 2 is below:
+
+ The Page Contents are below
+The Page content is : influences cropping calendars and harvest festivals. Pongal in Tamil Nadu, Bihu in Assam and Onam in Kerala are
+associated with regional agricultural cycles and traditions. Food habits also reflect climate: rice is important in many
+
+ The Meta Data is  below
+The Page content is : {'creationdate': '2026-11-05T13:47:10+00:00', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'trapped': '/False', 'page_label': '1', 'keywords': '', 'page': 0, 'producer': 'ReportLab PDF Library - (opensource)', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'subject': '(unspecified)', 'moddate': '2026-11-05T13:47:10+00:00', 'author': '(anonymous)', 'total_pages': 5, 'creator': '(unspecified)'}
+
+
+Output 2 -
+
+Stored Documents length is:148
+**************************************************
+Enter the 1st question: What are the traditional sports played in India?
+**************************************************
+
+ The Search Similarity score for Query 1 is below
+**************************************************
+The Result 1 is below:
+
+ The Page Contents are below
+The Page content is : Kabaddi, Football and Community Sport
+Kabaddi has deep roots in South Asian physical culture and is now played in organised domestic and international
+competitions. The Pro Kabaddi League, launched in 2014, brought a professional format and wider media attention.
+
+ The Meta Data is  below
+The Page content is : {'page_label': '4', 'page': 3, 'moddate': '2026-11-05T13:47:10+00:00', 'keywords': '', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'author': '(anonymous)', 'producer': 'ReportLab PDF Library - (opensource)', 'subject': '(unspecified)', 'total_pages': 5, 'creationdate': '2026-11-05T13:47:10+00:00', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'trapped': '/False', 'creator': '(unspecified)'}
+The Result 2 is below:
+
+ The Page Contents are below
+The Page content is : Kabaddi, Football and Community Sport
+Kabaddi has deep roots in South Asian physical culture and is now played in organised domestic and international
+competitions. The Pro Kabaddi League, launched in 2014, brought a professional format and wider media attention.
+
+ The Meta Data is  below
+The Page content is : {'creationdate': '2026-11-05T13:47:10+00:00', 'page': 3, 'producer': 'ReportLab PDF Library - (opensource)', 'moddate': '2026-11-05T13:47:10+00:00', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'author': '(anonymous)', 'total_pages': 5, 'trapped': '/False', 'page_label': '4', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'keywords': '', 'creator': '(unspecified)', 'subject': '(unspecified)'}
+The Result 3 is below:
+
+ The Page Contents are below
+The Page content is : Cricket became widely popular during the colonial period and developed into a major public sport after independence.
+India won the men’s Cricket World Cup in 1983 and 2011. Hockey has a distinguished history, including multiple
+
+ The Meta Data is  below
+The Page content is : {'creationdate': '2026-11-05T13:47:10+00:00', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'keywords': '', 'creator': '(unspecified)', 'trapped': '/False', 'producer': 'ReportLab PDF Library - (opensource)', 'total_pages': 5, 'subject': '(unspecified)', 'author': '(anonymous)', 'page_label': '2', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'page': 1, 'moddate': '2026-11-05T13:47:10+00:00'}
+**************************************************
+
+ The MMR Search score for Query 1 is below
+**************************************************
+The Result 1 is below:
+
+ The Page Contents are below
+The Page content is : Kabaddi, Football and Community Sport
+Kabaddi has deep roots in South Asian physical culture and is now played in organised domestic and international
+competitions. The Pro Kabaddi League, launched in 2014, brought a professional format and wider media attention.
+
+ The Meta Data is  below
+The Page content is : {'title': 'India: Intermixed History, Geography, Sports and Culture', 'creationdate': '2026-11-05T13:47:10+00:00', 'author': '(anonymous)', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'creator': '(unspecified)', 'keywords': '', 'page_label': '4', 'subject': '(unspecified)', 'trapped': '/False', 'moddate': '2026-11-05T13:47:10+00:00', 'page': 3, 'total_pages': 5, 'producer': 'ReportLab PDF Library - (opensource)'}
+The Result 2 is below:
+
+ The Page Contents are below
+The Page content is : Cricket became widely popular during the colonial period and developed into a major public sport after independence.
+India won the men’s Cricket World Cup in 1983 and 2011. Hockey has a distinguished history, including multiple
+
+ The Meta Data is  below
+The Page content is : {'subject': '(unspecified)', 'page': 1, 'title': 'India: Intermixed History, Geography, Sports and Culture', 'page_label': '2', 'producer': 'ReportLab PDF Library - (opensource)', 'total_pages': 5, 'creationdate': '2026-11-05T13:47:10+00:00', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'moddate': '2026-11-05T13:47:10+00:00', 'creator': '(unspecified)', 'author': '(anonymous)', 'keywords': '', 'trapped': '/False'}
+The Result 3 is below:
+
+ The Page Contents are below
+The Page content is : varied languages, landscapes, cultural practices and sporting traditions.
+Classical Dance, Music and Living Traditions
+India’s cultural heritage includes classical dance traditions such as Bharatanatyam, Kathak, Odissi, Kathakali,
+
+ The Meta Data is  below
+The Page content is : {'keywords': '', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'total_pages': 5, 'author': '(anonymous)', 'producer': 'ReportLab PDF Library - (opensource)', 'moddate': '2026-11-05T13:47:10+00:00', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'trapped': '/False', 'subject': '(unspecified)', 'creationdate': '2026-11-05T13:47:10+00:00', 'creator': '(unspecified)', 'page_label': '3', 'page': 2}
+Enter the 2nd question: How does Indian cuisine differ across regions?
+**************************************************
+
+ The MMR Search score for Query 2 is below
+**************************************************
+The Result 1 is below:
+
+ The Page Contents are below
+The Page content is : subcontinent. Sports, festivals, food, music and literature express local identities as well as shared experiences.
+Studying India through connected themes reveals how geography influences history, how history shapes culture, and
+how people adapt traditions to changing circumstances.
+
+ The Meta Data is  below
+The Page content is : {'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'keywords': '', 'author': '(anonymous)', 'total_pages': 5, 'creationdate': '2026-11-05T13:47:10+00:00', 'moddate': '2026-11-05T13:47:10+00:00', 'subject': '(unspecified)', 'page_label': '5', 'trapped': '/False', 'page': 4, 'creator': '(unspecified)', 'producer': 'ReportLab PDF Library - (opensource)'}
+The Result 2 is below:
+
+ The Page Contents are below
+The Page content is : India: Intermixed History, Geography, Sports & Culture
+Page 2
+Languages, Literature and Regional Identity
+India is linguistically diverse. The Constitution recognises 22 scheduled languages, while many more languages and
+
+ The Meta Data is  below
+The Page content is : {'total_pages': 5, 'trapped': '/False', 'page_label': '2', 'creationdate': '2026-11-05T13:47:10+00:00', 'subject': '(unspecified)', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'keywords': '', 'moddate': '2026-11-05T13:47:10+00:00', 'creator': '(unspecified)', 'author': '(anonymous)', 'page': 1, 'title': 'India: Intermixed History, Geography, Sports and Culture', 'producer': 'ReportLab PDF Library - (opensource)'}
+
+

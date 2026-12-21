@@ -1,0 +1,423 @@
+Output - 
+Stored Documents length is:13
+**************************************************
+Enter the 1st question: What are some important cultural traditions of Rajasthan?
+**************************************************
+
+ The MMR Search score for Query 1 is below
+**************************************************
+The Result 1 is below:
+
+ The Page Contents are below
+The Page content is : India: Intermixed History, Geography, Sports & Culture
+Page 2
+Languages, Literature and Regional Identity
+India is linguistically diverse. The Constitution recognises 22 scheduled languages, while many more languages and
+mother tongues are used in daily life. Indo-Aryan languages are widespread across much of northern, western and
+eastern India; Dravidian languages are prominent in the south; and Tibeto-Burman and Austroasiatic languages are
+represented in several regions. Literature, theatre, cinema, music and oral storytelling have developed in many
+languages. Regional film industries and literary traditions often portray local landscapes, food, festivals and historical
+memories. The Himalayas, Rivers and Pilgrimage
+The Himalayan system includes the Greater Himalaya, Lesser Himalaya and Shiwalik ranges. It contains glaciers
+and the headwaters of major river systems, including the Ganga and Brahmaputra. Rivers carry water and sediment
+to the northern plains, support irrigation and provide routes around which towns and sacred sites developed. Varanasi on the Ganga illustrates how river geography, pilgrimage, architecture, music and urban life intersect. Floods, erosion, glacial change and growing water demand make river-basin management a major contemporary
+challenge. The Delhi Sultanate and Vijayanagara
+From the early thirteenth century, several dynasties governed the Delhi Sultanate, including the Mamluk, Khalji,
+Tughlaq, Sayyid and Lodi dynasties. Political authority varied across the subcontinent, where regional kingdoms
+remained influential. The Vijayanagara Empire in the south became a major political and cultural centre from the
+fourteenth century. Its capital region near the Tungabhadra River contains remains of temples, markets, water
+structures and royal buildings. These sites reveal connections between river systems, irrigation, trade, architecture
+and political power. Cricket, Hockey and Modern India
+Cricket became widely popular during the colonial period and developed into a major public sport after independence. India won the men’s Cricket World Cup in 1983 and 2011. Hockey has a distinguished history, including multiple
+Olympic gold medals won by Indian men’s teams, particularly during the early and mid-twentieth century. Sport is
+shaped by schools, clubs, public facilities, professional leagues and media. Regional sporting cultures also matter:
+football has strong followings in West Bengal, Kerala, Goa and parts of the northeast, while kabaddi has deep roots
+in South Asian physical culture. The Mughal Era and the Arts
+The Mughal Empire was founded by Babur after the First Battle of Panipat in 1526. Akbar expanded and
+consolidated imperial power through military campaigns, alliances and administrative reforms. Mughal courts
+supported painting, architecture, literature, music and garden design. The Taj Mahal, commissioned by Shah Jahan
+in Agra, is a celebrated example of Mughal architecture. Artistic forms interacted with regional traditions and local
+craft skills.
+
+ The Meta Data is  below
+The Page content is : {'title': 'India: Intermixed History, Geography, Sports and Culture', 'moddate': '2026-11-05T13:47:10+00:00', 'trapped': '/False', 'creationdate': '2026-11-05T13:47:10+00:00', 'creator': '(unspecified)', 'keywords': '', 'page_label': '2', 'page': 1, 'total_pages': 5, 'subject': '(unspecified)', 'author': '(anonymous)', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'producer': 'ReportLab PDF Library - (opensource)'}
+The Result 2 is below:
+
+ The Page Contents are below
+The Page content is : Railways connected inland markets and ports, but also
+served colonial economic and strategic interests. Resistance took many forms, including the uprising of 1857,
+peasant and tribal movements, social reform, political associations and mass campaigns in the twentieth century. Freedom Movement and the Republic
+The Indian National Congress was founded in 1885. The freedom movement included constitutional reformers,
+revolutionaries, workers, peasants, social reformers and regional organisations. Mahatma Gandhi helped lead mass
+campaigns such as Non-Cooperation, Civil Disobedience and Quit India. Many leaders and local communities
+contributed in different ways. India became independent on 15 August 1947, and the Constitution came into effect on
+26 January 1950. The republic’s democratic institutions govern a country whose states and union territories contain
+varied languages, landscapes, cultural practices and sporting traditions. Classical Dance, Music and Living Traditions
+India’s cultural heritage includes classical dance traditions such as Bharatanatyam, Kathak, Odissi, Kathakali,
+Kuchipudi, Manipuri, Mohiniyattam and Sattriya, alongside numerous folk forms. Hindustani and Carnatic music have
+distinct histories and repertoires. Devotional, folk, tribal and contemporary music enrich public culture. Performances
+often take place during festivals connected with local seasons and sacred landscapes.
+
+ The Meta Data is  below
+The Page content is : {'producer': 'ReportLab PDF Library - (opensource)', 'total_pages': 5, 'author': '(anonymous)', 'subject': '(unspecified)', 'page_label': '3', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'creator': '(unspecified)', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'creationdate': '2026-11-05T13:47:10+00:00', 'page': 2, 'keywords': '', 'trapped': '/False', 'moddate': '2026-11-05T13:47:10+00:00'}
+Enter the 2nd question: What are the traditional sports played in India?
+**************************************************
+
+ The MMR Search score for Query 2 is below
+**************************************************
+The Result 1 is below:
+
+ The Page Contents are below
+The Page content is : Cultural traditions are living
+practices: artists, teachers, families and communities adapt them while transmitting techniques and stories to new
+generations. Olympics and Indian Athletes
+India’s Olympic history began in the early twentieth century. Norman Pritchard represented India at the 1900 Paris
+Olympics and won two silver medals. Indian men’s hockey teams achieved a remarkable run of Olympic success. Individual athletes have expanded India’s presence in athletics, wrestling, badminton, boxing, shooting and
+weightlifting. Neeraj Chopra won Olympic gold in javelin at Tokyo 2020. Wider sporting success depends on access
+to facilities, coaching, nutrition, sports science and opportunities for girls and boys across urban and rural regions. Biodiversity, Forests and Communities
+India contains deserts, alpine meadows, tropical forests, wetlands, mangroves, coral reefs and grasslands. The
+Western Ghats and Eastern Himalaya are globally significant biodiversity regions. Protected areas such as
+Kaziranga, Gir, Sundarbans, Periyar and Jim Corbett conserve important habitats and wildlife. The Sundarbans
+mangrove ecosystem is shaped by tides, river sediment and saline water. Conservation involves balancing ecological
+needs with the livelihoods and rights of communities living near forests, coasts and protected areas.
+
+ The Meta Data is  below
+The Page content is : {'author': '(anonymous)', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'subject': '(unspecified)', 'trapped': '/False', 'page': 2, 'keywords': '', 'page_label': '3', 'producer': 'ReportLab PDF Library - (opensource)', 'total_pages': 5, 'creator': '(unspecified)', 'creationdate': '2026-11-05T13:47:10+00:00', 'moddate': '2026-11-05T13:47:10+00:00'}
+The Result 2 is below:
+
+ The Page Contents are below
+The Page content is : India: Intermixed History, Geography, Sports & Culture
+Page 5
+Women in Public Life, Culture and Sport
+Women have contributed to India’s political, social, scientific, artistic and sporting histories. Savitribai Phule helped
+pioneer girls’ education in the nineteenth century. Sarojini Naidu participated in the freedom movement and later
+became a governor. Women scientists, administrators, writers, artists and athletes have expanded opportunities
+across generations. In sport, athletes such as P.
+
+ The Meta Data is  below
+The Page content is : {'page': 4, 'keywords': '', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'total_pages': 5, 'page_label': '5', 'creator': '(unspecified)', 'trapped': '/False', 'creationdate': '2026-11-05T13:47:10+00:00', 'subject': '(unspecified)', 'moddate': '2026-11-05T13:47:10+00:00', 'producer': 'ReportLab PDF Library - (opensource)', 'author': '(anonymous)', 'title': 'India: Intermixed History, Geography, Sports and Culture'}
+The Result 3 is below:
+
+ The Page Contents are below
+The Page content is : India: Intermixed History, Geography, Sports & Culture
+Page 3
+The Marathas and the Sahyadris
+In the seventeenth century, Chhatrapati Shivaji Maharaj established and expanded a Maratha kingdom in the
+western Deccan. Forts in the Sahyadri range, mobile cavalry, local administration and naval initiatives were important
+to Maratha power. The idea of Swarajya became central to the political vision associated with Shivaji. After his death,
+Maratha forces continued resistance during the Mughal–Maratha conflict. In the eighteenth century, the Peshwas and
+other Maratha houses became influential across large parts of India. Hill forts, mountain passes and the Konkan
+coast shaped military strategy. Colonial Rule, Railways and Resistance
+European trading companies established coastal bases from the sixteenth century onward. The English East India
+Company gradually acquired territorial power, particularly after Plassey in 1757 and Buxar in 1764. Colonial rule
+reshaped land revenue, trade, transport and administration.
+
+ The Meta Data is  below
+The Page content is : {'keywords': '', 'author': '(anonymous)', 'moddate': '2026-11-05T13:47:10+00:00', 'page': 2, 'subject': '(unspecified)', 'trapped': '/False', 'creationdate': '2026-11-05T13:47:10+00:00', 'creator': '(unspecified)', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'page_label': '3', 'producer': 'ReportLab PDF Library - (opensource)', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'total_pages': 5}
+**************************************************
+
+ The Multi Query Retriever Search for Query 2 is below
+**************************************************
+The Result 1 is below:
+
+ The Page Contents are below
+The Page content is : Cultural traditions are living
+practices: artists, teachers, families and communities adapt them while transmitting techniques and stories to new
+generations. Olympics and Indian Athletes
+India’s Olympic history began in the early twentieth century. Norman Pritchard represented India at the 1900 Paris
+Olympics and won two silver medals. Indian men’s hockey teams achieved a remarkable run of Olympic success. Individual athletes have expanded India’s presence in athletics, wrestling, badminton, boxing, shooting and
+weightlifting. Neeraj Chopra won Olympic gold in javelin at Tokyo 2020. Wider sporting success depends on access
+to facilities, coaching, nutrition, sports science and opportunities for girls and boys across urban and rural regions. Biodiversity, Forests and Communities
+India contains deserts, alpine meadows, tropical forests, wetlands, mangroves, coral reefs and grasslands. The
+Western Ghats and Eastern Himalaya are globally significant biodiversity regions. Protected areas such as
+Kaziranga, Gir, Sundarbans, Periyar and Jim Corbett conserve important habitats and wildlife. The Sundarbans
+mangrove ecosystem is shaped by tides, river sediment and saline water. Conservation involves balancing ecological
+needs with the livelihoods and rights of communities living near forests, coasts and protected areas.
+
+ The Meta Data is  below
+The Page content is : {'total_pages': 5, 'moddate': '2026-11-05T13:47:10+00:00', 'keywords': '', 'author': '(anonymous)', 'page_label': '3', 'producer': 'ReportLab PDF Library - (opensource)', 'creator': '(unspecified)', 'creationdate': '2026-11-05T13:47:10+00:00', 'trapped': '/False', 'subject': '(unspecified)', 'page': 2, 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'title': 'India: Intermixed History, Geography, Sports and Culture'}
+The Result 2 is below:
+
+ The Page Contents are below
+The Page content is : India: Intermixed History, Geography, Sports & Culture
+Page 5
+Women in Public Life, Culture and Sport
+Women have contributed to India’s political, social, scientific, artistic and sporting histories. Savitribai Phule helped
+pioneer girls’ education in the nineteenth century. Sarojini Naidu participated in the freedom movement and later
+became a governor. Women scientists, administrators, writers, artists and athletes have expanded opportunities
+across generations. In sport, athletes such as P.
+
+ The Meta Data is  below
+The Page content is : {'moddate': '2026-11-05T13:47:10+00:00', 'page': 4, 'total_pages': 5, 'page_label': '5', 'producer': 'ReportLab PDF Library - (opensource)', 'creator': '(unspecified)', 'keywords': '', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'author': '(anonymous)', 'trapped': '/False', 'creationdate': '2026-11-05T13:47:10+00:00', 'subject': '(unspecified)'}
+The Result 3 is below:
+
+ The Page Contents are below
+The Page content is : India: Intermixed History, Geography, Sports & Culture
+Page 3
+The Marathas and the Sahyadris
+In the seventeenth century, Chhatrapati Shivaji Maharaj established and expanded a Maratha kingdom in the
+western Deccan. Forts in the Sahyadri range, mobile cavalry, local administration and naval initiatives were important
+to Maratha power. The idea of Swarajya became central to the political vision associated with Shivaji. After his death,
+Maratha forces continued resistance during the Mughal–Maratha conflict. In the eighteenth century, the Peshwas and
+other Maratha houses became influential across large parts of India. Hill forts, mountain passes and the Konkan
+coast shaped military strategy. Colonial Rule, Railways and Resistance
+European trading companies established coastal bases from the sixteenth century onward. The English East India
+Company gradually acquired territorial power, particularly after Plassey in 1757 and Buxar in 1764. Colonial rule
+reshaped land revenue, trade, transport and administration.
+
+ The Meta Data is  below
+The Page content is : {'trapped': '/False', 'author': '(anonymous)', 'creator': '(unspecified)', 'keywords': '', 'producer': 'ReportLab PDF Library - (opensource)', 'moddate': '2026-11-05T13:47:10+00:00', 'page': 2, 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'total_pages': 5, 'title': 'India: Intermixed History, Geography, Sports and Culture', 'page_label': '3', 'creationdate': '2026-11-05T13:47:10+00:00', 'subject': '(unspecified)'}
+
+Output 2 -
+
+Stored Documents length is:26
+**************************************************
+Enter the 1st question: Which Indian states have the longest coastlines?
+**************************************************
+
+ The MMR Search score for Query 1 is below
+**************************************************
+The Result 1 is below:
+
+ The Page Contents are below
+The Page content is : Buildings also responded to climate through courtyards, water channels, shaded spaces and carefully
+designed gardens. Plateaus, Coasts and Maritime Exchange
+The Deccan Plateau covers much of peninsular India and is bordered by the Western and Eastern Ghats. The
+Godavari, Krishna and Kaveri generally flow eastward, while the Narmada and Tapi flow westward. India’s long
+coastline has supported fishing communities, ports and maritime exchange. Ancient and medieval trading networks
+linked Indian ports with East Africa, Arabia and Southeast Asia. Seasonal monsoon winds helped sailors navigate the
+Indian Ocean, carrying spices, textiles, metals, ideas and religious traditions.
+
+ The Meta Data is  below
+The Page content is : {'trapped': '/False', 'keywords': '', 'subject': '(unspecified)', 'page_label': '2', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'moddate': '2026-11-05T13:47:10+00:00', 'producer': 'ReportLab PDF Library - (opensource)', 'creator': '(unspecified)', 'total_pages': 5, 'page': 1, 'creationdate': '2026-11-05T13:47:10+00:00', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'author': '(anonymous)'}
+The Result 2 is below:
+
+ The Page Contents are below
+The Page content is : India: Intermixed History, Geography, Sports & Culture
+Page 2
+Languages, Literature and Regional Identity
+India is linguistically diverse. The Constitution recognises 22 scheduled languages, while many more languages and
+mother tongues are used in daily life. Indo-Aryan languages are widespread across much of northern, western and
+eastern India; Dravidian languages are prominent in the south; and Tibeto-Burman and Austroasiatic languages are
+represented in several regions. Literature, theatre, cinema, music and oral storytelling have developed in many
+languages. Regional film industries and literary traditions often portray local landscapes, food, festivals and historical
+memories. The Himalayas, Rivers and Pilgrimage
+The Himalayan system includes the Greater Himalaya, Lesser Himalaya and Shiwalik ranges. It contains glaciers
+and the headwaters of major river systems, including the Ganga and Brahmaputra. Rivers carry water and sediment
+to the northern plains, support irrigation and provide routes around which towns and sacred sites developed. Varanasi on the Ganga illustrates how river geography, pilgrimage, architecture, music and urban life intersect. Floods, erosion, glacial change and growing water demand make river-basin management a major contemporary
+challenge. The Delhi Sultanate and Vijayanagara
+From the early thirteenth century, several dynasties governed the Delhi Sultanate, including the Mamluk, Khalji,
+Tughlaq, Sayyid and Lodi dynasties. Political authority varied across the subcontinent, where regional kingdoms
+remained influential. The Vijayanagara Empire in the south became a major political and cultural centre from the
+fourteenth century. Its capital region near the Tungabhadra River contains remains of temples, markets, water
+structures and royal buildings. These sites reveal connections between river systems, irrigation, trade, architecture
+and political power. Cricket, Hockey and Modern India
+Cricket became widely popular during the colonial period and developed into a major public sport after independence. India won the men’s Cricket World Cup in 1983 and 2011. Hockey has a distinguished history, including multiple
+Olympic gold medals won by Indian men’s teams, particularly during the early and mid-twentieth century. Sport is
+shaped by schools, clubs, public facilities, professional leagues and media. Regional sporting cultures also matter:
+football has strong followings in West Bengal, Kerala, Goa and parts of the northeast, while kabaddi has deep roots
+in South Asian physical culture. The Mughal Era and the Arts
+The Mughal Empire was founded by Babur after the First Battle of Panipat in 1526. Akbar expanded and
+consolidated imperial power through military campaigns, alliances and administrative reforms. Mughal courts
+supported painting, architecture, literature, music and garden design. The Taj Mahal, commissioned by Shah Jahan
+in Agra, is a celebrated example of Mughal architecture. Artistic forms interacted with regional traditions and local
+craft skills.
+
+ The Meta Data is  below
+The Page content is : {'page_label': '2', 'trapped': '/False', 'moddate': '2026-11-05T13:47:10+00:00', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'author': '(anonymous)', 'page': 1, 'keywords': '', 'producer': 'ReportLab PDF Library - (opensource)', 'creationdate': '2026-11-05T13:47:10+00:00', 'total_pages': 5, 'subject': '(unspecified)', 'creator': '(unspecified)', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf'}
+Enter the 2nd question: What are the major climatic characteristics of India?
+**************************************************
+
+ The MMR Search score for Query 2 is below
+**************************************************
+The Result 1 is below:
+
+ The Page Contents are below
+The Page content is : Use reliable academic and official sources when verifying specialised claims. The Subcontinent and Its Early Settlements
+India’s physical landscape has shaped settlement, exchange and political power for thousands of years. The
+Himalayas form a high northern barrier, while mountain passes in the northwest have enabled movement of traders,
+migrants and armies. The Indus and its tributaries supported one of the world’s earliest urban cultures. Harappa,
+Mohenjo-daro, Dholavira and other sites reveal planned streets, drainage systems, craft production and
+long-distance trade during the Mature Harappan period, approximately 2600–1900 BCE. The planned streets and
+water systems of these cities show how geography, engineering and community organisation interacted. Monsoon, Agriculture and Festivals
+The Indian summer monsoon is central to agriculture, reservoirs, rivers and daily life. Its timing and distribution vary:
+the Western Ghats receive heavy rainfall on their windward side, while parts of the Deccan plateau lie in a rain
+shadow. The Thar Desert is arid, whereas parts of the northeast receive very high rainfall. Seasonal rainfall
+influences cropping calendars and harvest festivals. Pongal in Tamil Nadu, Bihu in Assam and Onam in Kerala are
+associated with regional agricultural cycles and traditions. Food habits also reflect climate: rice is important in many
+wetter regions, while millets have long been cultivated in drier areas. Mahajanapadas, Magadha and the Mauryas
+By the sixth century BCE, northern India contained several large states known as mahajanapadas. Magadha
+expanded under rulers including Bimbisara and Ajatashatru. In the late fourth century BCE, Chandragupta Maurya
+established the Mauryan Empire with guidance traditionally associated with Chanakya. Ashoka, who ruled in the third
+century BCE, promoted dhamma after the Kalinga War and supported Buddhism. His inscriptions on rocks and pillars
+are valuable historical sources. The empire’s reach across varied plains, forests and trade routes illustrates the
+importance of geography to administration and communication.
+
+ The Meta Data is  below
+The Page content is : {'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'keywords': '', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'trapped': '/False', 'producer': 'ReportLab PDF Library - (opensource)', 'page_label': '1', 'creationdate': '2026-11-05T13:47:10+00:00', 'creator': '(unspecified)', 'total_pages': 5, 'page': 0, 'author': '(anonymous)', 'moddate': '2026-11-05T13:47:10+00:00', 'subject': '(unspecified)'}
+The Result 2 is below:
+
+ The Page Contents are below
+The Page content is : India: Intermixed History, Geography, Sports & Culture
+Page 2
+Languages, Literature and Regional Identity
+India is linguistically diverse. The Constitution recognises 22 scheduled languages, while many more languages and
+mother tongues are used in daily life. Indo-Aryan languages are widespread across much of northern, western and
+eastern India; Dravidian languages are prominent in the south; and Tibeto-Burman and Austroasiatic languages are
+represented in several regions. Literature, theatre, cinema, music and oral storytelling have developed in many
+languages. Regional film industries and literary traditions often portray local landscapes, food, festivals and historical
+memories. The Himalayas, Rivers and Pilgrimage
+The Himalayan system includes the Greater Himalaya, Lesser Himalaya and Shiwalik ranges. It contains glaciers
+and the headwaters of major river systems, including the Ganga and Brahmaputra. Rivers carry water and sediment
+to the northern plains, support irrigation and provide routes around which towns and sacred sites developed. Varanasi on the Ganga illustrates how river geography, pilgrimage, architecture, music and urban life intersect. Floods, erosion, glacial change and growing water demand make river-basin management a major contemporary
+challenge. The Delhi Sultanate and Vijayanagara
+From the early thirteenth century, several dynasties governed the Delhi Sultanate, including the Mamluk, Khalji,
+Tughlaq, Sayyid and Lodi dynasties. Political authority varied across the subcontinent, where regional kingdoms
+remained influential. The Vijayanagara Empire in the south became a major political and cultural centre from the
+fourteenth century. Its capital region near the Tungabhadra River contains remains of temples, markets, water
+structures and royal buildings. These sites reveal connections between river systems, irrigation, trade, architecture
+and political power. Cricket, Hockey and Modern India
+Cricket became widely popular during the colonial period and developed into a major public sport after independence. India won the men’s Cricket World Cup in 1983 and 2011. Hockey has a distinguished history, including multiple
+Olympic gold medals won by Indian men’s teams, particularly during the early and mid-twentieth century. Sport is
+shaped by schools, clubs, public facilities, professional leagues and media. Regional sporting cultures also matter:
+football has strong followings in West Bengal, Kerala, Goa and parts of the northeast, while kabaddi has deep roots
+in South Asian physical culture. The Mughal Era and the Arts
+The Mughal Empire was founded by Babur after the First Battle of Panipat in 1526. Akbar expanded and
+consolidated imperial power through military campaigns, alliances and administrative reforms. Mughal courts
+supported painting, architecture, literature, music and garden design. The Taj Mahal, commissioned by Shah Jahan
+in Agra, is a celebrated example of Mughal architecture. Artistic forms interacted with regional traditions and local
+craft skills.
+
+ The Meta Data is  below
+The Page content is : {'page': 1, 'moddate': '2026-11-05T13:47:10+00:00', 'producer': 'ReportLab PDF Library - (opensource)', 'creator': '(unspecified)', 'trapped': '/False', 'total_pages': 5, 'keywords': '', 'page_label': '2', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'creationdate': '2026-11-05T13:47:10+00:00', 'author': '(anonymous)', 'subject': '(unspecified)', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf'}
+The Result 3 is below:
+
+ The Page Contents are below
+The Page content is : Satellite data also
+supports agriculture, disaster response and resource planning. Kabaddi, Football and Community Sport
+Kabaddi has deep roots in South Asian physical culture and is now played in organised domestic and international
+competitions. The Pro Kabaddi League, launched in 2014, brought a professional format and wider media attention. Football has strong followings in several Indian regions, including West Bengal, Kerala, Goa and the northeast. Local
+clubs, school tournaments and community grounds are important to sporting identity. Traditional games and village
+tournaments remain part of community life beyond televised professional competitions. Architecture, Climate and Craft
+Indian architecture reflects changing materials, beliefs, technologies and political relationships. Buddhist stupas and
+monasteries, rock-cut caves at Ajanta and Ellora, Hindu and Jain temples, Sultanate mosques, Mughal gardens,
+Rajput forts, Sikh gurdwaras and colonial civic buildings form a varied record. Building styles travelled through trade,
+pilgrimage, migration and conquest, then adapted to local climates and crafts. Courtyards, stepwells, jalis, verandas
+and thick walls are examples of design responses to heat, water and light. Disaster Risk and Resilience
+India faces multiple hazards: Himalayan and northeast earthquakes, floods in river basins, cyclones along both
+coasts, droughts in semi-arid regions and landslides in mountainous terrain. The 1999 Odisha super cyclone and the
+2004 Indian Ocean tsunami highlighted the importance of early warning, evacuation and coastal preparedness. Resilience depends on accurate forecasts, public communication, safe infrastructure, local knowledge, ecosystem
+protection and coordinated emergency services. Mangroves, wetlands and healthy watersheds can reduce some
+hazard impacts while supporting biodiversity and livelihoods. Cinema, History and Popular Culture
+Indian cinema developed through several language industries, including Hindi, Tamil, Telugu, Malayalam, Kannada,
+Bengali and Marathi. Early silent films were followed by talkies, studio systems, parallel cinema, commercial
+blockbusters and digital distribution. Filmmakers have explored social change, history, family, migration and regional
+identity. Historical films and television can introduce audiences to the past, but dramatic storytelling may simplify
+events or combine fictional and documented characters.
+
+ The Meta Data is  below
+The Page content is : {'keywords': '', 'page_label': '4', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'moddate': '2026-11-05T13:47:10+00:00', 'author': '(anonymous)', 'page': 3, 'subject': '(unspecified)', 'creationdate': '2026-11-05T13:47:10+00:00', 'trapped': '/False', 'producer': 'ReportLab PDF Library - (opensource)', 'total_pages': 5, 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'creator': '(unspecified)'}
+**************************************************
+
+ The Multi Query Retriever Search for Query 2 is below
+**************************************************
+The Result 1 is below:
+
+ The Page Contents are below
+The Page content is : Use reliable academic and official sources when verifying specialised claims. The Subcontinent and Its Early Settlements
+India’s physical landscape has shaped settlement, exchange and political power for thousands of years. The
+Himalayas form a high northern barrier, while mountain passes in the northwest have enabled movement of traders,
+migrants and armies. The Indus and its tributaries supported one of the world’s earliest urban cultures. Harappa,
+Mohenjo-daro, Dholavira and other sites reveal planned streets, drainage systems, craft production and
+long-distance trade during the Mature Harappan period, approximately 2600–1900 BCE. The planned streets and
+water systems of these cities show how geography, engineering and community organisation interacted. Monsoon, Agriculture and Festivals
+The Indian summer monsoon is central to agriculture, reservoirs, rivers and daily life. Its timing and distribution vary:
+the Western Ghats receive heavy rainfall on their windward side, while parts of the Deccan plateau lie in a rain
+shadow. The Thar Desert is arid, whereas parts of the northeast receive very high rainfall. Seasonal rainfall
+influences cropping calendars and harvest festivals. Pongal in Tamil Nadu, Bihu in Assam and Onam in Kerala are
+associated with regional agricultural cycles and traditions. Food habits also reflect climate: rice is important in many
+wetter regions, while millets have long been cultivated in drier areas. Mahajanapadas, Magadha and the Mauryas
+By the sixth century BCE, northern India contained several large states known as mahajanapadas. Magadha
+expanded under rulers including Bimbisara and Ajatashatru. In the late fourth century BCE, Chandragupta Maurya
+established the Mauryan Empire with guidance traditionally associated with Chanakya. Ashoka, who ruled in the third
+century BCE, promoted dhamma after the Kalinga War and supported Buddhism. His inscriptions on rocks and pillars
+are valuable historical sources. The empire’s reach across varied plains, forests and trade routes illustrates the
+importance of geography to administration and communication.
+
+ The Meta Data is  below
+The Page content is : {'author': '(anonymous)', 'keywords': '', 'total_pages': 5, 'trapped': '/False', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'subject': '(unspecified)', 'page_label': '1', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'producer': 'ReportLab PDF Library - (opensource)', 'page': 0, 'creator': '(unspecified)', 'creationdate': '2026-11-05T13:47:10+00:00', 'moddate': '2026-11-05T13:47:10+00:00'}
+The Result 2 is below:
+
+ The Page Contents are below
+The Page content is : Satellite data also
+supports agriculture, disaster response and resource planning. Kabaddi, Football and Community Sport
+Kabaddi has deep roots in South Asian physical culture and is now played in organised domestic and international
+competitions. The Pro Kabaddi League, launched in 2014, brought a professional format and wider media attention. Football has strong followings in several Indian regions, including West Bengal, Kerala, Goa and the northeast. Local
+clubs, school tournaments and community grounds are important to sporting identity. Traditional games and village
+tournaments remain part of community life beyond televised professional competitions. Architecture, Climate and Craft
+Indian architecture reflects changing materials, beliefs, technologies and political relationships. Buddhist stupas and
+monasteries, rock-cut caves at Ajanta and Ellora, Hindu and Jain temples, Sultanate mosques, Mughal gardens,
+Rajput forts, Sikh gurdwaras and colonial civic buildings form a varied record. Building styles travelled through trade,
+pilgrimage, migration and conquest, then adapted to local climates and crafts. Courtyards, stepwells, jalis, verandas
+and thick walls are examples of design responses to heat, water and light. Disaster Risk and Resilience
+India faces multiple hazards: Himalayan and northeast earthquakes, floods in river basins, cyclones along both
+coasts, droughts in semi-arid regions and landslides in mountainous terrain. The 1999 Odisha super cyclone and the
+2004 Indian Ocean tsunami highlighted the importance of early warning, evacuation and coastal preparedness. Resilience depends on accurate forecasts, public communication, safe infrastructure, local knowledge, ecosystem
+protection and coordinated emergency services. Mangroves, wetlands and healthy watersheds can reduce some
+hazard impacts while supporting biodiversity and livelihoods. Cinema, History and Popular Culture
+Indian cinema developed through several language industries, including Hindi, Tamil, Telugu, Malayalam, Kannada,
+Bengali and Marathi. Early silent films were followed by talkies, studio systems, parallel cinema, commercial
+blockbusters and digital distribution. Filmmakers have explored social change, history, family, migration and regional
+identity. Historical films and television can introduce audiences to the past, but dramatic storytelling may simplify
+events or combine fictional and documented characters.
+
+ The Meta Data is  below
+The Page content is : {'subject': '(unspecified)', 'creator': '(unspecified)', 'moddate': '2026-11-05T13:47:10+00:00', 'creationdate': '2026-11-05T13:47:10+00:00', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'trapped': '/False', 'page': 3, 'keywords': '', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'page_label': '4', 'total_pages': 5, 'author': '(anonymous)', 'producer': 'ReportLab PDF Library - (opensource)'}
+The Result 3 is below:
+
+ The Page Contents are below
+The Page content is : Buildings also responded to climate through courtyards, water channels, shaded spaces and carefully
+designed gardens. Plateaus, Coasts and Maritime Exchange
+The Deccan Plateau covers much of peninsular India and is bordered by the Western and Eastern Ghats. The
+Godavari, Krishna and Kaveri generally flow eastward, while the Narmada and Tapi flow westward. India’s long
+coastline has supported fishing communities, ports and maritime exchange. Ancient and medieval trading networks
+linked Indian ports with East Africa, Arabia and Southeast Asia. Seasonal monsoon winds helped sailors navigate the
+Indian Ocean, carrying spices, textiles, metals, ideas and religious traditions.
+
+ The Meta Data is  below
+The Page content is : {'page': 1, 'creator': '(unspecified)', 'keywords': '', 'page_label': '2', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'subject': '(unspecified)', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'moddate': '2026-11-05T13:47:10+00:00', 'trapped': '/False', 'creationdate': '2026-11-05T13:47:10+00:00', 'producer': 'ReportLab PDF Library - (opensource)', 'total_pages': 5, 'author': '(anonymous)'}
+The Result 4 is below:
+
+ The Page Contents are below
+The Page content is : India: Intermixed History, Geography, Sports & Culture
+Page 2
+Languages, Literature and Regional Identity
+India is linguistically diverse. The Constitution recognises 22 scheduled languages, while many more languages and
+mother tongues are used in daily life. Indo-Aryan languages are widespread across much of northern, western and
+eastern India; Dravidian languages are prominent in the south; and Tibeto-Burman and Austroasiatic languages are
+represented in several regions. Literature, theatre, cinema, music and oral storytelling have developed in many
+languages. Regional film industries and literary traditions often portray local landscapes, food, festivals and historical
+memories. The Himalayas, Rivers and Pilgrimage
+The Himalayan system includes the Greater Himalaya, Lesser Himalaya and Shiwalik ranges. It contains glaciers
+and the headwaters of major river systems, including the Ganga and Brahmaputra. Rivers carry water and sediment
+to the northern plains, support irrigation and provide routes around which towns and sacred sites developed. Varanasi on the Ganga illustrates how river geography, pilgrimage, architecture, music and urban life intersect. Floods, erosion, glacial change and growing water demand make river-basin management a major contemporary
+challenge. The Delhi Sultanate and Vijayanagara
+From the early thirteenth century, several dynasties governed the Delhi Sultanate, including the Mamluk, Khalji,
+Tughlaq, Sayyid and Lodi dynasties. Political authority varied across the subcontinent, where regional kingdoms
+remained influential. The Vijayanagara Empire in the south became a major political and cultural centre from the
+fourteenth century. Its capital region near the Tungabhadra River contains remains of temples, markets, water
+structures and royal buildings. These sites reveal connections between river systems, irrigation, trade, architecture
+and political power. Cricket, Hockey and Modern India
+Cricket became widely popular during the colonial period and developed into a major public sport after independence. India won the men’s Cricket World Cup in 1983 and 2011. Hockey has a distinguished history, including multiple
+Olympic gold medals won by Indian men’s teams, particularly during the early and mid-twentieth century. Sport is
+shaped by schools, clubs, public facilities, professional leagues and media. Regional sporting cultures also matter:
+football has strong followings in West Bengal, Kerala, Goa and parts of the northeast, while kabaddi has deep roots
+in South Asian physical culture. The Mughal Era and the Arts
+The Mughal Empire was founded by Babur after the First Battle of Panipat in 1526. Akbar expanded and
+consolidated imperial power through military campaigns, alliances and administrative reforms. Mughal courts
+supported painting, architecture, literature, music and garden design. The Taj Mahal, commissioned by Shah Jahan
+in Agra, is a celebrated example of Mughal architecture. Artistic forms interacted with regional traditions and local
+craft skills.
+
+ The Meta Data is  below
+The Page content is : {'page': 1, 'producer': 'ReportLab PDF Library - (opensource)', 'author': '(anonymous)', 'page_label': '2', 'keywords': '', 'creator': '(unspecified)', 'total_pages': 5, 'creationdate': '2026-11-05T13:47:10+00:00', 'trapped': '/False', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'subject': '(unspecified)', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'moddate': '2026-11-05T13:47:10+00:00'}

@@ -1,0 +1,332 @@
+Query 1-
+
+Enter the question: Who were the prominent personalities associated with India's freedom struggle?
+**************************************************
+
+The Search Similarity score is below
+**************************************************
+Match 1 is below
+
+ The Page_content is below: 
+The Page content is : peasant and tribal movements, social reform, political associations and mass campaigns in the twentieth century.
+Freedom Movement and the Republic
+The Indian National Congress was founded in 1885. The freedom movement included constitutional reformers,
+
+ The Meta Data is below: 
+The Meta Data is : {'creator': '(unspecified)', 'total_pages': 5, 'author': '(anonymous)', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'page': 2, 'keywords': '', 'page_label': '3', 'trapped': '/False', 'subject': '(unspecified)', 'producer': 'ReportLab PDF Library - (opensource)', 'moddate': '2026-11-05T13:47:10+00:00', 'creationdate': '2026-11-05T13:47:10+00:00', 'title': 'India: Intermixed History, Geography, Sports and Culture'}
+
+ The Document score is below: 
+The Document score is : 0.5236839652061462
+Match 2 is below
+
+ The Page_content is below: 
+The Page content is : revolutionaries, workers, peasants, social reformers and regional organisations. Mahatma Gandhi helped lead mass
+campaigns such as Non-Cooperation, Civil Disobedience and Quit India. Many leaders and local communities
+
+ The Meta Data is below: 
+The Meta Data is : {'title': 'India: Intermixed History, Geography, Sports and Culture', 'trapped': '/False', 'page_label': '3', 'author': '(anonymous)', 'producer': 'ReportLab PDF Library - (opensource)', 'subject': '(unspecified)', 'moddate': '2026-11-05T13:47:10+00:00', 'creationdate': '2026-11-05T13:47:10+00:00', 'keywords': '', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'creator': '(unspecified)', 'total_pages': 5, 'page': 2}
+
+ The Document score is below: 
+The Document score is : 0.5895360112190247
+**************************************************
+
+ The Retriever Results with similarity are below:
+The Result 1 is below:
+**************************************************
+
+ The Page Contents are below
+The Page content is : peasant and tribal movements, social reform, political associations and mass campaigns in the twentieth century.
+Freedom Movement and the Republic
+The Indian National Congress was founded in 1885. The freedom movement included constitutional reformers,
+
+ The Meta Data is  below
+The Page content is : {'creationdate': '2026-11-05T13:47:10+00:00', 'total_pages': 5, 'trapped': '/False', 'page': 2, 'moddate': '2026-11-05T13:47:10+00:00', 'producer': 'ReportLab PDF Library - (opensource)', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'creator': '(unspecified)', 'subject': '(unspecified)', 'page_label': '3', 'author': '(anonymous)', 'keywords': '', 'title': 'India: Intermixed History, Geography, Sports and Culture'}
+**************************************************
+The Result 2 is below:
+**************************************************
+
+ The Page Contents are below
+The Page content is : revolutionaries, workers, peasants, social reformers and regional organisations. Mahatma Gandhi helped lead mass
+campaigns such as Non-Cooperation, Civil Disobedience and Quit India. Many leaders and local communities
+
+ The Meta Data is  below
+The Page content is : {'keywords': '', 'producer': 'ReportLab PDF Library - (opensource)', 'author': '(anonymous)', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'total_pages': 5, 'trapped': '/False', 'page': 2, 'creationdate': '2026-11-05T13:47:10+00:00', 'subject': '(unspecified)', 'page_label': '3', 'creator': '(unspecified)', 'moddate': '2026-11-05T13:47:10+00:00', 'title': 'India: Intermixed History, Geography, Sports and Culture'}
+**************************************************
+The Result 3 is below:
+**************************************************
+
+ The Page Contents are below
+The Page content is : pioneer girls’ education in the nineteenth century. Sarojini Naidu participated in the freedom movement and later
+became a governor. Women scientists, administrators, writers, artists and athletes have expanded opportunities
+
+ The Meta Data is  below
+The Page content is : {'author': '(anonymous)', 'creationdate': '2026-11-05T13:47:10+00:00', 'page': 4, 'creator': '(unspecified)', 'total_pages': 5, 'subject': '(unspecified)', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'trapped': '/False', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'keywords': '', 'producer': 'ReportLab PDF Library - (opensource)', 'moddate': '2026-11-05T13:47:10+00:00', 'page_label': '5'}
+**************************************************
+
+Query 2 -
+
+Enter the question: What were the major events of the Indian independence movement?
+**************************************************
+
+ The Search Similarity score is below
+**************************************************
+Match 1 is below
+
+ The Page_content is below: 
+The Page content is : peasant and tribal movements, social reform, political associations and mass campaigns in the twentieth century.
+Freedom Movement and the Republic
+The Indian National Congress was founded in 1885. The freedom movement included constitutional reformers,
+
+ The Meta Data is below: 
+The Meta Data is : {'author': '(anonymous)', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'subject': '(unspecified)', 'moddate': '2026-11-05T13:47:10+00:00', 'trapped': '/False', 'creator': '(unspecified)', 'keywords': '', 'total_pages': 5, 'creationdate': '2026-11-05T13:47:10+00:00', 'page_label': '3', 'producer': 'ReportLab PDF Library - (opensource)', 'page': 2, 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf'}
+
+ The Document score is below: 
+The Document score is : 0.5200237035751343
+Match 2 is below
+
+ The Page_content is below: 
+The Page content is : peasant and tribal movements, social reform, political associations and mass campaigns in the twentieth century.
+Freedom Movement and the Republic
+The Indian National Congress was founded in 1885. The freedom movement included constitutional reformers,
+
+ The Meta Data is below: 
+The Meta Data is : {'creationdate': '2026-11-05T13:47:10+00:00', 'trapped': '/False', 'page_label': '3', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'author': '(anonymous)', 'total_pages': 5, 'subject': '(unspecified)', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'keywords': '', 'page': 2, 'creator': '(unspecified)', 'moddate': '2026-11-05T13:47:10+00:00', 'producer': 'ReportLab PDF Library - (opensource)'}
+
+ The Document score is below: 
+The Document score is : 0.5200237035751343
+**************************************************
+
+ The Retriever Results with similarity are below:
+The Result 1 is below:
+**************************************************
+
+ The Page Contents are below
+The Page content is : peasant and tribal movements, social reform, political associations and mass campaigns in the twentieth century.
+Freedom Movement and the Republic
+The Indian National Congress was founded in 1885. The freedom movement included constitutional reformers,
+
+ The Meta Data is  below
+The Page content is : {'page_label': '3', 'creator': '(unspecified)', 'trapped': '/False', 'subject': '(unspecified)', 'keywords': '', 'author': '(anonymous)', 'producer': 'ReportLab PDF Library - (opensource)', 'total_pages': 5, 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'creationdate': '2026-11-05T13:47:10+00:00', 'page': 2, 'title': 'India: Intermixed History, Geography, Sports and Culture', 'moddate': '2026-11-05T13:47:10+00:00'}
+**************************************************
+The Result 2 is below:
+**************************************************
+
+ The Page Contents are below
+The Page content is : peasant and tribal movements, social reform, political associations and mass campaigns in the twentieth century.
+Freedom Movement and the Republic
+The Indian National Congress was founded in 1885. The freedom movement included constitutional reformers,
+
+ The Meta Data is  below
+The Page content is : {'keywords': '', 'producer': 'ReportLab PDF Library - (opensource)', 'trapped': '/False', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'creationdate': '2026-11-05T13:47:10+00:00', 'moddate': '2026-11-05T13:47:10+00:00', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'total_pages': 5, 'subject': '(unspecified)', 'author': '(anonymous)', 'page_label': '3', 'creator': '(unspecified)', 'page': 2}
+**************************************************
+The Result 3 is below:
+**************************************************
+
+ The Page Contents are below
+The Page content is : contributed in different ways. India became independent on 15 August 1947, and the Constitution came into effect on
+26 January 1950. The republic’s democratic institutions govern a country whose states and union territories contain
+
+ The Meta Data is  below
+The Page content is : {'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'moddate': '2026-11-05T13:47:10+00:00', 'keywords': '', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'page': 2, 'author': '(anonymous)', 'page_label': '3', 'creator': '(unspecified)', 'trapped': '/False', 'producer': 'ReportLab PDF Library - (opensource)', 'subject': '(unspecified)', 'creationdate': '2026-11-05T13:47:10+00:00', 'total_pages': 5}
+**************************************************
+
+Query 3 -
+Which important battles shaped Indian history?
+
+Enter the question: Which important battles shaped Indian history?
+**************************************************
+
+ The Search Similarity score is below
+**************************************************
+Match 1 is below
+
+ The Page_content is below: 
+The Page content is : Maratha forces continued resistance during the Mughal–Maratha conflict. In the eighteenth century, the Peshwas and
+other Maratha houses became influential across large parts of India. Hill forts, mountain passes and the Konkan
+coast shaped military strategy.
+Colonial Rule, Railways and Resistance
+
+ The Meta Data is below: 
+The Meta Data is : {'author': '(anonymous)', 'subject': '(unspecified)', 'trapped': '/False', 'page': 2, 'creationdate': '2026-11-05T13:47:10+00:00', 'creator': '(unspecified)', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'total_pages': 5, 'producer': 'ReportLab PDF Library - (opensource)', 'moddate': '2026-11-05T13:47:10+00:00', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'keywords': '', 'page_label': '3'}
+
+ The Document score is below: 
+The Document score is : 0.6334860920906067
+Match 2 is below
+
+ The Page_content is below: 
+The Page content is : Maratha forces continued resistance during the Mughal–Maratha conflict. In the eighteenth century, the Peshwas and
+other Maratha houses became influential across large parts of India. Hill forts, mountain passes and the Konkan
+coast shaped military strategy.
+Colonial Rule, Railways and Resistance
+
+ The Meta Data is below: 
+The Meta Data is : {'title': 'India: Intermixed History, Geography, Sports and Culture', 'author': '(anonymous)', 'producer': 'ReportLab PDF Library - (opensource)', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'keywords': '', 'creationdate': '2026-11-05T13:47:10+00:00', 'moddate': '2026-11-05T13:47:10+00:00', 'creator': '(unspecified)', 'page': 2, 'page_label': '3', 'subject': '(unspecified)', 'trapped': '/False', 'total_pages': 5}
+
+ The Document score is below: 
+The Document score is : 0.6334860920906067
+**************************************************
+
+ The Retriever Results with similarity are below:
+The Result 1 is below:
+**************************************************
+
+ The Page Contents are below
+The Page content is : Maratha forces continued resistance during the Mughal–Maratha conflict. In the eighteenth century, the Peshwas and
+other Maratha houses became influential across large parts of India. Hill forts, mountain passes and the Konkan
+coast shaped military strategy.
+Colonial Rule, Railways and Resistance
+
+ The Meta Data is  below
+The Page content is : {'page_label': '3', 'total_pages': 5, 'creationdate': '2026-11-05T13:47:10+00:00', 'subject': '(unspecified)', 'trapped': '/False', 'producer': 'ReportLab PDF Library - (opensource)', 'moddate': '2026-11-05T13:47:10+00:00', 'creator': '(unspecified)', 'page': 2, 'keywords': '', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'author': '(anonymous)'}
+**************************************************
+The Result 2 is below:
+**************************************************
+
+ The Page Contents are below
+The Page content is : Maratha forces continued resistance during the Mughal–Maratha conflict. In the eighteenth century, the Peshwas and
+other Maratha houses became influential across large parts of India. Hill forts, mountain passes and the Konkan
+coast shaped military strategy.
+Colonial Rule, Railways and Resistance
+
+ The Meta Data is  below
+The Page content is : {'trapped': '/False', 'page': 2, 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'total_pages': 5, 'moddate': '2026-11-05T13:47:10+00:00', 'creationdate': '2026-11-05T13:47:10+00:00', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'producer': 'ReportLab PDF Library - (opensource)', 'keywords': '', 'author': '(anonymous)', 'subject': '(unspecified)', 'page_label': '3', 'creator': '(unspecified)'}
+**************************************************
+The Result 3 is below:
+**************************************************
+
+ The Page Contents are below
+The Page content is : Maratha forces continued resistance during the Mughal–Maratha conflict. In the eighteenth century, the Peshwas and
+other Maratha houses became influential across large parts of India. Hill forts, mountain passes and the Konkan
+coast shaped military strategy.
+Colonial Rule, Railways and Resistance
+
+ The Meta Data is  below
+The Page content is : {'author': '(anonymous)', 'keywords': '', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'moddate': '2026-11-05T13:47:10+00:00', 'total_pages': 5, 'title': 'India: Intermixed History, Geography, Sports and Culture', 'trapped': '/False', 'creator': '(unspecified)', 'page_label': '3', 'subject': '(unspecified)', 'creationdate': '2026-11-05T13:47:10+00:00', 'page': 2, 'producer': 'ReportLab PDF Library - (opensource)'}
+**************************************************
+
+
+Query 4 -(Together 2 Questions)
+The Search Similarity score for Query 1 is below
+**************************************************
+Match 1 is below
+
+ The Page_content is below: 
+The Page content is : revolutionaries, workers, peasants, social reformers and regional organisations. Mahatma Gandhi helped lead mass
+campaigns such as Non-Cooperation, Civil Disobedience and Quit India. Many leaders and local communities
+
+ The Meta Data is below: 
+The Meta Data is : {'keywords': '', 'page_label': '3', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'page': 2, 'moddate': '2026-11-05T13:47:10+00:00', 'creationdate': '2026-11-05T13:47:10+00:00', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'creator': '(unspecified)', 'subject': '(unspecified)', 'producer': 'ReportLab PDF Library - (opensource)', 'total_pages': 5, 'author': '(anonymous)', 'trapped': '/False'}
+
+ The Document score is below: 
+The Document score is : 0.7080476880073547
+Match 2 is below
+
+ The Page_content is below: 
+The Page content is : India: Intermixed History, Geography, Sports & Culture
+Page 3
+The Marathas and the Sahyadris
+In the seventeenth century, Chhatrapati Shivaji Maharaj established and expanded a Maratha kingdom in the
+
+ The Meta Data is below: 
+The Meta Data is : {'title': 'India: Intermixed History, Geography, Sports and Culture', 'page_label': '3', 'keywords': '', 'total_pages': 5, 'creationdate': '2026-11-05T13:47:10+00:00', 'trapped': '/False', 'moddate': '2026-11-05T13:47:10+00:00', 'creator': '(unspecified)', 'subject': '(unspecified)', 'producer': 'ReportLab PDF Library - (opensource)', 'page': 2, 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'author': '(anonymous)'}
+
+ The Document score is below: 
+The Document score is : 0.7220733165740967
+**************************************************
+
+ The Retriever 1 Results with similarity are below:
+The Result 1 is below:
+
+ The Page Contents are below
+The Page content is : revolutionaries, workers, peasants, social reformers and regional organisations. Mahatma Gandhi helped lead mass
+campaigns such as Non-Cooperation, Civil Disobedience and Quit India. Many leaders and local communities
+
+ The Meta Data is  below
+The Page content is : {'moddate': '2026-11-05T13:47:10+00:00', 'subject': '(unspecified)', 'trapped': '/False', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'page': 2, 'author': '(anonymous)', 'creator': '(unspecified)', 'producer': 'ReportLab PDF Library - (opensource)', 'keywords': '', 'page_label': '3', 'total_pages': 5, 'creationdate': '2026-11-05T13:47:10+00:00', 'title': 'India: Intermixed History, Geography, Sports and Culture'}
+The Result 2 is below:
+
+ The Page Contents are below
+The Page content is : India: Intermixed History, Geography, Sports & Culture
+Page 3
+The Marathas and the Sahyadris
+In the seventeenth century, Chhatrapati Shivaji Maharaj established and expanded a Maratha kingdom in the
+
+ The Meta Data is  below
+The Page content is : {'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'producer': 'ReportLab PDF Library - (opensource)', 'moddate': '2026-11-05T13:47:10+00:00', 'creator': '(unspecified)', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'page': 2, 'keywords': '', 'trapped': '/False', 'subject': '(unspecified)', 'author': '(anonymous)', 'creationdate': '2026-11-05T13:47:10+00:00', 'total_pages': 5, 'page_label': '3'}
+The Result 3 is below:
+
+ The Page Contents are below
+The Page content is : 8. How have historical movements and constitutional democracy shaped modern India?
+RAG experiment: Ask a question combining two themes, such as “How did geography influence Maratha military strategy?” or “How
+
+ The Meta Data is  below
+The Page content is : {'creationdate': '2026-11-05T13:47:10+00:00', 'total_pages': 5, 'subject': '(unspecified)', 'page': 4, 'author': '(anonymous)', 'producer': 'ReportLab PDF Library - (opensource)', 'page_label': '5', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'keywords': '', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'moddate': '2026-11-05T13:47:10+00:00', 'creator': '(unspecified)', 'trapped': '/False'}
+Enter the second question: Who are some of India's most famous cricket personalities?
+**************************************************
+
+ The Search Similarity score for Query 2 is below
+**************************************************
+Match 1 is below
+
+ The Page_content is below: 
+The Page Section is: Cricket became widely popular during the colonial period and developed into a major public sport after independence.
+India won the men’s Cricket World Cup in 1983 and 2011. Hockey has a distinguished history, including multiple
+
+ The Meta Data is below: 
+The Page Section is: {'trapped': '/False', 'keywords': '', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'page_label': '2', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'subject': '(unspecified)', 'author': '(anonymous)', 'creator': '(unspecified)', 'total_pages': 5, 'producer': 'ReportLab PDF Library - (opensource)', 'moddate': '2026-11-05T13:47:10+00:00', 'creationdate': '2026-11-05T13:47:10+00:00', 'page': 1}
+
+ The Document score is below: 
+The Document score is: 0.6406059265136719
+Match 2 is below
+
+ The Page_content is below: 
+The Page Section is: Individual athletes have expanded India’s presence in athletics, wrestling, badminton, boxing, shooting and
+weightlifting. Neeraj Chopra won Olympic gold in javelin at Tokyo 2020. Wider sporting success depends on access
+
+ The Meta Data is below: 
+The Page Section is: {'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'total_pages': 5, 'author': '(anonymous)', 'page': 2, 'title': 'India: Intermixed History, Geography, Sports and Culture', 'page_label': '3', 'subject': '(unspecified)', 'moddate': '2026-11-05T13:47:10+00:00', 'creationdate': '2026-11-05T13:47:10+00:00', 'trapped': '/False', 'producer': 'ReportLab PDF Library - (opensource)', 'keywords': '', 'creator': '(unspecified)'}
+
+ The Document score is below: 
+The Document score is: 0.7169726490974426
+Match 3 is below
+
+ The Page_content is below: 
+The Page Section is: India: Intermixed History, Geography, Sports & Culture
+Page 5
+Women in Public Life, Culture and Sport
+Women have contributed to India’s political, social, scientific, artistic and sporting histories. Savitribai Phule helped
+
+ The Meta Data is below: 
+The Page Section is: {'moddate': '2026-11-05T13:47:10+00:00', 'producer': 'ReportLab PDF Library - (opensource)', 'total_pages': 5, 'title': 'India: Intermixed History, Geography, Sports and Culture', 'creator': '(unspecified)', 'trapped': '/False', 'author': '(anonymous)', 'keywords': '', 'page_label': '5', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'subject': '(unspecified)', 'creationdate': '2026-11-05T13:47:10+00:00', 'page': 4}
+
+ The Document score is below: 
+The Document score is: 0.7320587038993835
+**************************************************
+
+ The Retriever 2 Results with similarity are below:
+The Result 1 is below:
+
+ The Page Contents are below
+The Page Content is : Cricket became widely popular during the colonial period and developed into a major public sport after independence.
+India won the men’s Cricket World Cup in 1983 and 2011. Hockey has a distinguished history, including multiple
+
+ The Meta Data is  below
+The Page Content is : {'page': 1, 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'author': '(anonymous)', 'page_label': '2', 'creationdate': '2026-11-05T13:47:10+00:00', 'moddate': '2026-11-05T13:47:10+00:00', 'producer': 'ReportLab PDF Library - (opensource)', 'creator': '(unspecified)', 'trapped': '/False', 'subject': '(unspecified)', 'total_pages': 5, 'keywords': '', 'title': 'India: Intermixed History, Geography, Sports and Culture'}
+The Result 2 is below:
+
+ The Page Contents are below
+The Page Content is : Individual athletes have expanded India’s presence in athletics, wrestling, badminton, boxing, shooting and
+weightlifting. Neeraj Chopra won Olympic gold in javelin at Tokyo 2020. Wider sporting success depends on access
+
+ The Meta Data is  below
+The Page Content is : {'title': 'India: Intermixed History, Geography, Sports and Culture', 'moddate': '2026-11-05T13:47:10+00:00', 'author': '(anonymous)', 'creator': '(unspecified)', 'trapped': '/False', 'keywords': '', 'creationdate': '2026-11-05T13:47:10+00:00', 'subject': '(unspecified)', 'page': 2, 'total_pages': 5, 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'producer': 'ReportLab PDF Library - (opensource)', 'page_label': '3'}
+The Result 3 is below:
+
+ The Page Contents are below
+The Page Content is : India: Intermixed History, Geography, Sports & Culture
+Page 5
+Women in Public Life, Culture and Sport
+Women have contributed to India’s political, social, scientific, artistic and sporting histories. Savitribai Phule helped
+
+ The Meta Data is  below
+The Page Content is : {'producer': 'ReportLab PDF Library - (opensource)', 'page_label': '5', 'creationdate': '2026-11-05T13:47:10+00:00', 'page': 4, 'creator': '(unspecified)', 'moddate': '2026-11-05T13:47:10+00:00', 'subject': '(unspecified)', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'keywords': '', 'author': '(anonymous)', 'trapped': '/False', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'total_pages': 5}

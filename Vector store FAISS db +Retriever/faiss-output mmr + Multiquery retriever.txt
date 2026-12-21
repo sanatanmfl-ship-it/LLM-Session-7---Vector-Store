@@ -1,0 +1,221 @@
+FAISS Vector Store loaded successfully!
+**************************************************
+Stored Documents length is: 13
+**************************************************
+Enter the 1st question: Who was Maharana Pratap and what was his contribution to Mewar?
+**************************************************
+
+MMR SEARCH RESULTS FOR QUERY 1
+**************************************************
+
+The Result 1 is below:
+
+Page Content:
+India: Intermixed History, Geography, Sports & Culture
+Page 3
+The Marathas and the Sahyadris
+In the seventeenth century, Chhatrapati Shivaji Maharaj established and expanded a Maratha kingdom in the
+western Deccan. Forts in the Sahyadri range, mobile cavalry, local administration and naval initiatives were important
+to Maratha power. The idea of Swarajya became central to the political vision associated with Shivaji. After his death,
+Maratha forces continued resistance during the Mughal–Maratha conflict. In the eighteenth century, the Peshwas and
+other Maratha houses became influential across large parts of India. Hill forts, mountain passes and the Konkan
+coast shaped military strategy. Colonial Rule, Railways and Resistance
+European trading companies established coastal bases from the sixteenth century onward. The English East India
+Company gradually acquired territorial power, particularly after Plassey in 1757 and Buxar in 1764. Colonial rule
+reshaped land revenue, trade, transport and administration.
+
+Metadata:
+{'producer': 'ReportLab PDF Library - (opensource)', 'creator': '(unspecified)', 'creationdate': '2026-11-05T13:47:10+00:00', 'author': '(anonymous)', 'keywords': '', 'moddate': '2026-11-05T13:47:10+00:00', 'subject': '(unspecified)', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'trapped': '/False', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'total_pages': 5, 'page': 2, 'page_label': '3'}
+==================================================
+
+The Result 2 is below:
+
+Page Content:
+Railways connected inland markets and ports, but also
+served colonial economic and strategic interests. Resistance took many forms, including the uprising of 1857,
+peasant and tribal movements, social reform, political associations and mass campaigns in the twentieth century. Freedom Movement and the Republic
+The Indian National Congress was founded in 1885. The freedom movement included constitutional reformers,
+revolutionaries, workers, peasants, social reformers and regional organisations. Mahatma Gandhi helped lead mass
+campaigns such as Non-Cooperation, Civil Disobedience and Quit India. Many leaders and local communities
+contributed in different ways. India became independent on 15 August 1947, and the Constitution came into effect on
+26 January 1950. The republic’s democratic institutions govern a country whose states and union territories contain
+varied languages, landscapes, cultural practices and sporting traditions. Classical Dance, Music and Living Traditions
+India’s cultural heritage includes classical dance traditions such as Bharatanatyam, Kathak, Odissi, Kathakali,
+Kuchipudi, Manipuri, Mohiniyattam and Sattriya, alongside numerous folk forms. Hindustani and Carnatic music have
+distinct histories and repertoires. Devotional, folk, tribal and contemporary music enrich public culture. Performances
+often take place during festivals connected with local seasons and sacred landscapes.
+
+Metadata:
+{'producer': 'ReportLab PDF Library - (opensource)', 'creator': '(unspecified)', 'creationdate': '2026-11-05T13:47:10+00:00', 'author': '(anonymous)', 'keywords': '', 'moddate': '2026-11-05T13:47:10+00:00', 'subject': '(unspecified)', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'trapped': '/False', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'total_pages': 5, 'page': 2, 'page_label': '3'}
+==================================================
+Enter the 2nd question: Which important battles shaped Indian history?
+**************************************************
+
+MMR SEARCH RESULTS FOR QUERY 2
+**************************************************
+
+The Result 1 is below:
+
+Page Content:
+India: Intermixed History, Geography, Sports & Culture
+Page 3
+The Marathas and the Sahyadris
+In the seventeenth century, Chhatrapati Shivaji Maharaj established and expanded a Maratha kingdom in the
+western Deccan. Forts in the Sahyadri range, mobile cavalry, local administration and naval initiatives were important
+to Maratha power. The idea of Swarajya became central to the political vision associated with Shivaji. After his death,
+Maratha forces continued resistance during the Mughal–Maratha conflict. In the eighteenth century, the Peshwas and
+other Maratha houses became influential across large parts of India. Hill forts, mountain passes and the Konkan
+coast shaped military strategy. Colonial Rule, Railways and Resistance
+European trading companies established coastal bases from the sixteenth century onward. The English East India
+Company gradually acquired territorial power, particularly after Plassey in 1757 and Buxar in 1764. Colonial rule
+reshaped land revenue, trade, transport and administration.
+
+Metadata:
+{'producer': 'ReportLab PDF Library - (opensource)', 'creator': '(unspecified)', 'creationdate': '2026-11-05T13:47:10+00:00', 'author': '(anonymous)', 'keywords': '', 'moddate': '2026-11-05T13:47:10+00:00', 'subject': '(unspecified)', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'trapped': '/False', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'total_pages': 5, 'page': 2, 'page_label': '3'}
+==================================================
+
+The Result 2 is below:
+
+Page Content:
+Railways connected inland markets and ports, but also
+served colonial economic and strategic interests. Resistance took many forms, including the uprising of 1857,
+peasant and tribal movements, social reform, political associations and mass campaigns in the twentieth century. Freedom Movement and the Republic
+The Indian National Congress was founded in 1885. The freedom movement included constitutional reformers,
+revolutionaries, workers, peasants, social reformers and regional organisations. Mahatma Gandhi helped lead mass
+campaigns such as Non-Cooperation, Civil Disobedience and Quit India. Many leaders and local communities
+contributed in different ways. India became independent on 15 August 1947, and the Constitution came into effect on
+26 January 1950. The republic’s democratic institutions govern a country whose states and union territories contain
+varied languages, landscapes, cultural practices and sporting traditions. Classical Dance, Music and Living Traditions
+India’s cultural heritage includes classical dance traditions such as Bharatanatyam, Kathak, Odissi, Kathakali,
+Kuchipudi, Manipuri, Mohiniyattam and Sattriya, alongside numerous folk forms. Hindustani and Carnatic music have
+distinct histories and repertoires. Devotional, folk, tribal and contemporary music enrich public culture. Performances
+often take place during festivals connected with local seasons and sacred landscapes.
+
+Metadata:
+{'producer': 'ReportLab PDF Library - (opensource)', 'creator': '(unspecified)', 'creationdate': '2026-11-05T13:47:10+00:00', 'author': '(anonymous)', 'keywords': '', 'moddate': '2026-11-05T13:47:10+00:00', 'subject': '(unspecified)', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'trapped': '/False', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'total_pages': 5, 'page': 2, 'page_label': '3'}
+==================================================
+
+The Result 3 is below:
+
+Page Content:
+Satellite data also
+supports agriculture, disaster response and resource planning. Kabaddi, Football and Community Sport
+Kabaddi has deep roots in South Asian physical culture and is now played in organised domestic and international
+competitions. The Pro Kabaddi League, launched in 2014, brought a professional format and wider media attention. Football has strong followings in several Indian regions, including West Bengal, Kerala, Goa and the northeast. Local
+clubs, school tournaments and community grounds are important to sporting identity. Traditional games and village
+tournaments remain part of community life beyond televised professional competitions. Architecture, Climate and Craft
+Indian architecture reflects changing materials, beliefs, technologies and political relationships. Buddhist stupas and
+monasteries, rock-cut caves at Ajanta and Ellora, Hindu and Jain temples, Sultanate mosques, Mughal gardens,
+Rajput forts, Sikh gurdwaras and colonial civic buildings form a varied record. Building styles travelled through trade,
+pilgrimage, migration and conquest, then adapted to local climates and crafts. Courtyards, stepwells, jalis, verandas
+and thick walls are examples of design responses to heat, water and light. Disaster Risk and Resilience
+India faces multiple hazards: Himalayan and northeast earthquakes, floods in river basins, cyclones along both
+coasts, droughts in semi-arid regions and landslides in mountainous terrain. The 1999 Odisha super cyclone and the
+2004 Indian Ocean tsunami highlighted the importance of early warning, evacuation and coastal preparedness. Resilience depends on accurate forecasts, public communication, safe infrastructure, local knowledge, ecosystem
+protection and coordinated emergency services. Mangroves, wetlands and healthy watersheds can reduce some
+hazard impacts while supporting biodiversity and livelihoods. Cinema, History and Popular Culture
+Indian cinema developed through several language industries, including Hindi, Tamil, Telugu, Malayalam, Kannada,
+Bengali and Marathi. Early silent films were followed by talkies, studio systems, parallel cinema, commercial
+blockbusters and digital distribution. Filmmakers have explored social change, history, family, migration and regional
+identity. Historical films and television can introduce audiences to the past, but dramatic storytelling may simplify
+events or combine fictional and documented characters.
+
+Metadata:
+{'producer': 'ReportLab PDF Library - (opensource)', 'creator': '(unspecified)', 'creationdate': '2026-11-05T13:47:10+00:00', 'author': '(anonymous)', 'keywords': '', 'moddate': '2026-11-05T13:47:10+00:00', 'subject': '(unspecified)', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'trapped': '/False', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'total_pages': 5, 'page': 3, 'page_label': '4'}
+==================================================
+**************************************************
+
+MULTI-QUERY SEARCH RESULTS FOR QUERY 2
+**************************************************
+
+The Result 1 is below:
+
+Page Content:
+Railways connected inland markets and ports, but also
+served colonial economic and strategic interests. Resistance took many forms, including the uprising of 1857,
+peasant and tribal movements, social reform, political associations and mass campaigns in the twentieth century. Freedom Movement and the Republic
+The Indian National Congress was founded in 1885. The freedom movement included constitutional reformers,
+revolutionaries, workers, peasants, social reformers and regional organisations. Mahatma Gandhi helped lead mass
+campaigns such as Non-Cooperation, Civil Disobedience and Quit India. Many leaders and local communities
+contributed in different ways. India became independent on 15 August 1947, and the Constitution came into effect on
+26 January 1950. The republic’s democratic institutions govern a country whose states and union territories contain
+varied languages, landscapes, cultural practices and sporting traditions. Classical Dance, Music and Living Traditions
+India’s cultural heritage includes classical dance traditions such as Bharatanatyam, Kathak, Odissi, Kathakali,
+Kuchipudi, Manipuri, Mohiniyattam and Sattriya, alongside numerous folk forms. Hindustani and Carnatic music have
+distinct histories and repertoires. Devotional, folk, tribal and contemporary music enrich public culture. Performances
+often take place during festivals connected with local seasons and sacred landscapes.
+
+Metadata:
+{'producer': 'ReportLab PDF Library - (opensource)', 'creator': '(unspecified)', 'creationdate': '2026-11-05T13:47:10+00:00', 'author': '(anonymous)', 'keywords': '', 'moddate': '2026-11-05T13:47:10+00:00', 'subject': '(unspecified)', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'trapped': '/False', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'total_pages': 5, 'page': 2, 'page_label': '3'}
+==================================================
+
+The Result 2 is below:
+
+Page Content:
+Use reliable academic and official sources when verifying specialised claims. The Subcontinent and Its Early Settlements
+India’s physical landscape has shaped settlement, exchange and political power for thousands of years. The
+Himalayas form a high northern barrier, while mountain passes in the northwest have enabled movement of traders,
+migrants and armies. The Indus and its tributaries supported one of the world’s earliest urban cultures. Harappa,
+Mohenjo-daro, Dholavira and other sites reveal planned streets, drainage systems, craft production and
+long-distance trade during the Mature Harappan period, approximately 2600–1900 BCE. The planned streets and
+water systems of these cities show how geography, engineering and community organisation interacted. Monsoon, Agriculture and Festivals
+The Indian summer monsoon is central to agriculture, reservoirs, rivers and daily life. Its timing and distribution vary:
+the Western Ghats receive heavy rainfall on their windward side, while parts of the Deccan plateau lie in a rain
+shadow. The Thar Desert is arid, whereas parts of the northeast receive very high rainfall. Seasonal rainfall
+influences cropping calendars and harvest festivals. Pongal in Tamil Nadu, Bihu in Assam and Onam in Kerala are
+associated with regional agricultural cycles and traditions. Food habits also reflect climate: rice is important in many
+wetter regions, while millets have long been cultivated in drier areas. Mahajanapadas, Magadha and the Mauryas
+By the sixth century BCE, northern India contained several large states known as mahajanapadas. Magadha
+expanded under rulers including Bimbisara and Ajatashatru. In the late fourth century BCE, Chandragupta Maurya
+established the Mauryan Empire with guidance traditionally associated with Chanakya. Ashoka, who ruled in the third
+century BCE, promoted dhamma after the Kalinga War and supported Buddhism. His inscriptions on rocks and pillars
+are valuable historical sources. The empire’s reach across varied plains, forests and trade routes illustrates the
+importance of geography to administration and communication.
+
+Metadata:
+{'producer': 'ReportLab PDF Library - (opensource)', 'creator': '(unspecified)', 'creationdate': '2026-11-05T13:47:10+00:00', 'author': '(anonymous)', 'keywords': '', 'moddate': '2026-11-05T13:47:10+00:00', 'subject': '(unspecified)', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'trapped': '/False', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'total_pages': 5, 'page': 0, 'page_label': '1'}
+==================================================
+
+The Result 3 is below:
+
+Page Content:
+India: Intermixed History, Geography, Sports & Culture
+Page 3
+The Marathas and the Sahyadris
+In the seventeenth century, Chhatrapati Shivaji Maharaj established and expanded a Maratha kingdom in the
+western Deccan. Forts in the Sahyadri range, mobile cavalry, local administration and naval initiatives were important
+to Maratha power. The idea of Swarajya became central to the political vision associated with Shivaji. After his death,
+Maratha forces continued resistance during the Mughal–Maratha conflict. In the eighteenth century, the Peshwas and
+other Maratha houses became influential across large parts of India. Hill forts, mountain passes and the Konkan
+coast shaped military strategy. Colonial Rule, Railways and Resistance
+European trading companies established coastal bases from the sixteenth century onward. The English East India
+Company gradually acquired territorial power, particularly after Plassey in 1757 and Buxar in 1764. Colonial rule
+reshaped land revenue, trade, transport and administration.
+
+Metadata:
+{'producer': 'ReportLab PDF Library - (opensource)', 'creator': '(unspecified)', 'creationdate': '2026-11-05T13:47:10+00:00', 'author': '(anonymous)', 'keywords': '', 'moddate': '2026-11-05T13:47:10+00:00', 'subject': '(unspecified)', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'trapped': '/False', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'total_pages': 5, 'page': 2, 'page_label': '3'}
+==================================================
+
+The Result 4 is below:
+
+Page Content:
+V. Sindhu, Mary Kom, Mirabai Chanu and Sakshi Malik have
+inspired wider participation. Equal access to education, safety, coaching, healthcare and leadership remains
+essential. Urbanisation, Heritage and the Future
+India’s cities are centres of education, manufacturing, services, transport and innovation. Urbanisation creates
+opportunities but also pressures on housing, air quality, water supply, waste management and public transport. Digital public infrastructure has changed how many people access services and make payments. At the same time,
+historic neighbourhoods, craft clusters, languages, monuments and ecological spaces need protection. Sustainable
+development requires connecting technological progress with social inclusion, cultural continuity and environmental
+responsibility. A Shared Landscape, Many Identities
+India’s history cannot be understood through a single dynasty, language, religion or region. Its diversity has grown
+through migration, trade, conflict, cooperation, environmental change and creative exchange. Mountain communities,
+river-valley farmers, pastoral groups, coastal traders, forest dwellers and urban populations have all shaped the
+subcontinent. Sports, festivals, food, music and literature express local identities as well as shared experiences. Studying India through connected themes reveals how geography influences history, how history shapes culture, and
+how people adapt traditions to changing circumstances. Practice questions for retrieval testing
+1. How have the Himalayas and mountain passes influenced movement and political history? 2. In what ways does the monsoon shape agriculture, festivals and water management? 3. How did the geography of the Sahyadris affect Maratha military strategy? 4. Give two examples of cultural exchange through Indian Ocean trade. 5. How are sport, public facilities and regional identity connected in India? 6. Compare the role of rivers in pilgrimage, agriculture and urban development. 7. Which examples connect science, geography and disaster management? 8. How have historical movements and constitutional democracy shaped modern India? RAG experiment: Ask a question combining two themes, such as “How did geography influence Maratha military strategy?” or “How
+does the monsoon connect agriculture and festivals?” Inspect the retrieved chunks and assess whether they contain enough context to
+answer accurately.
+
+Metadata:
+{'producer': 'ReportLab PDF Library - (opensource)', 'creator': '(unspecified)', 'creationdate': '2026-11-05T13:47:10+00:00', 'author': '(anonymous)', 'keywords': '', 'moddate': '2026-11-05T13:47:10+00:00', 'subject': '(unspecified)', 'title': 'India: Intermixed History, Geography, Sports and Culture', 'trapped': '/False', 'source': 'D:\\Sanatan Khanolkar  workspace\\LLM Concepts + Project Files(Practice)\\LLM Session 7 - Vector Store(Element of vector Database)\\India_Intermixed_History_Geography_Sports_Culture.pdf', 'total_pages': 5, 'page': 4, 'page_label': '5'}
+==================================================
